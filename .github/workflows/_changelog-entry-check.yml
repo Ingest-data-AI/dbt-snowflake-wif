@@ -49,7 +49,7 @@ jobs:
                 For details on how to document a change, see the [Contributing Guide](https://github.com/dbt-labs/dbt-adapters/blob/main/CONTRIBUTING.md).
         steps:
         -   id: comment
-            uses: peter-evans/find-comment@v3
+            uses: peter-evans/find-comment@v4
             with:
                 issue-number: ${{ inputs.pull-request }}
                 comment-author: ${{ env.AUTHOR }}
